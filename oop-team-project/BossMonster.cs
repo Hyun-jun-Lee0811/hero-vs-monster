@@ -48,7 +48,7 @@ namespace oop_team_project
 
         private void ChaosSkill(Creature hero) {
             Console.WriteLine(Name + "의 카오스 에너지 공격");
-            BattleGame.battlePowerResult.AddDamage(IsHero, TakeDamage(AttackPower + ChaosPower));
+            BattleGame.battlePowerResult.AddDamage(IsHero, hero.TakeDamage(AttackPower + ChaosPower));
         }
 
         private void JudgmentSkill(Creature hero) {
